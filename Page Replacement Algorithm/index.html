@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Replacement Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="header-container">
+        <h2>Page Replacement Algorithm Simulator</h2>
+        <p class="subtitle">Visualize and compare FIFO, LRU, and Optimal memory management algorithms.</p>
+    </div>
+
+    <div class="input-grid">
+        <div class="input-group">
+            <label for="pages" class="input-label">Page Reference String</label>
+            <input id="pages" type="text" placeholder="e.g., 7 0 1 2 0 3 0 4">
+        </div>
+
+        <div class="input-group">
+            <label for="frames" class="input-label">Number of Frames</label>
+            <input id="frames" type="number" placeholder="e.g., 3" min="1">
+        </div>
+
+        <div class="input-group">
+            <label for="algo" class="input-label">Select Algorithm</label>
+            <select id="algo">
+                <option value="1">First-In, First-Out (FIFO)</option>
+                <option value="2">Least Recently Used (LRU)</option>
+                <option value="3">Optimal</option>
+            </select>
+        </div>
+    </div>
+
+    <button onclick="runSimulation()">Run Simulation</button>
+
+    <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
